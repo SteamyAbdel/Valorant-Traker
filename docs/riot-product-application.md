@@ -45,7 +45,7 @@ Use your **Default Group** (or create a group and select it).
 Example if you deploy later:
 
 ```
-https://github.com/YOUR_USERNAME/Valorant-Traker
+https://github.com/SteamyAbdel/Valorant-Traker
 ```
 
 Or:
